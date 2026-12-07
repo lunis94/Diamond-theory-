@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DT-001 | Specific Warm-up — Body Before Football (Diamond Theory)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            slatex: {
+              950: '#070b14',
+              900: '#0d1424',
+              850: '#131d33',
+              800: '#1a2742',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #070b14;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+    .panel-card {
+      background: linear-gradient(155deg, rgba(19, 29, 51, 0.94), rgba(13, 20, 36, 0.98));
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.7);
+    }
+    .scenario-btn.active {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border-color: #60a5fa;
+      color: #ffffff;
+      box-shadow: 0 8px 22px -6px rgba(37, 99, 235, 0.6);
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0d1424;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #28385c;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slatex-950 text-slate-100 selection:bg-blue-500/30 selection:text-blue-200">
+  <!-- Header -->
+  <header class="border-b border-slate-800/80 bg-slatex-900/90 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-[1480px] mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-700 flex items-center justify-center shadow-lg shadow-blue-900/50 shrink-0">
+          <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polygon points="12 2 22 12 12 22 2 12" />
+            <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2 py-0.5 text-xs font-mono font-bold rounded-md bg-blue-500/15 text-blue-300 border border-blue-400/25">
+              DT-001
+            </span>
+            <h1 class="text-sm sm:text-lg font-extrabold tracking-tight text-white truncate">
+              Specific Warm-up — Body Before Football (Diamond Theory)
+            </h1>
+          </div>
+          <p class="text-xs text-slate-400 truncate">
+            Tactical &amp; Cognitive Interactive Simulator • Dynamic Diamond Geometry &amp; Equipment Mechanics
+          </p>
+        </div>
+      </div>
+
+      <!-- Motto Pill -->
+      <div class="hidden xl:flex items-center gap-2.5">
+        <div class="px-3 py-1.5 rounded-xl bg-slatex-850 border border-slate-700/70 text-xs">
+          <span class="text-blue-400 font-bold">Vision Creates Time</span>
+          <span class="text-slate-500 mx-1.5">|</span>
+          <span class="font-mono text-[11px] text-slate-300">Scan → Predict → Timing → Decision → Execution</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="flex-1 max-w-[1480px] w-full mx-auto px-3 sm:px-6 py-4 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+    <!-- Left / Center Pitch & Scenario Stage (7 cols) -->
+    <section class="lg:col-span-7 flex flex-col gap-3.5">
+      <!-- Scenario Selector Tabs -->
+      <div class="panel-card rounded-2xl p-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2 px-1">
+          <span class="text-xs font-bold text-slate-300 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-blue-400"></span>
+            Tactical Scenarios (Step-by-Step Rules Without Visual Clutter):
+          </span>
+          <span id="scenarioTag" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-400/30">
+            Scenario 1: Diamond &amp; Equipment
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-5 gap-2" id="scenarioButtons">
+          <button
+            type="button"
+            data-scenario="1"
+            class="scenario-btn active rounded-xl px-2.5 py-2 text-left border border-slate-700/80 bg-slatex-850/90 hover:border-blue-400/60 transition cursor-pointer"
+          >
+            <div class="text-xs font-bold truncate">1. Diamond &amp; Gear</div>
+            <div class="text-[10px] opacity-80 truncate">10m×7m • Pole/Cone/Dot</div>
+          </button>
+
+          <button
+            type="button"
+            data-scenario="2"
+            class="scenario-btn rounded-xl px-2.5 py-2 text-left border border-slate-700/80 bg-slatex-850/90 hover:border-blue-400/60 transition cursor-pointer"
+          >
+            <div class="text-xs font-bold truncate">2. Lateral Escape</div>
+            <div class="text-[10px] opacity-80 truncate">Off Pole → Behind Cone</div>
+          </button>
+
+          <button
+            type="button"
+            data-scenario="3A"
+            class="scenario-btn rounded-xl px-2.5 py-2 text-left border border-slate-700/80 bg-slatex-850/90 hover:border-blue-400/60 transition cursor-pointer"
+          >
+            <div class="text-xs font-bold truncate">3A. Toward Lateral</div>
+            <div class="text-[10px] opacity-80 truncate">C/D Drops Back Space</div>
+          </button>
+
+          <button
+            type="button"
+            data-scenario="3B"
+            class="scenario-btn rounded-xl px-2.5 py-2 text-left border border-slate-700/80 bg-slatex-850/90 hover:border-blue-400/60 transition cursor-pointer"
+          >
+            <div class="text-xs font-bold truncate">3B. Not Toward C/D</div>
+            <div class="text-[10px] opacity-80 truncate">Hold Until Pass to B</div>
+          </button>
+
+          <button
+            type="button"
+            data-scenario="4"
+            class="scenario-btn rounded-xl px-2.5 py-2 text-left border border-slate-700/80 bg-slatex-850/90 hover:border-blue-400/60 transition cursor-pointer"
+          >
+            <div class="text-xs font-bold truncate">4. Press &amp; Full Tempo</div>
+            <div class="text-[10px] opacity-80 truncate">Closure + 3&amp;3 Rotation</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Pitch Canvas Stage -->
+      <div class="panel-card rounded-2xl p-2.5 sm:p-3 relative">
+        <!-- Top Status Strip -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2 px-1 text-xs">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="activeStepPill" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">
+              Step 1/4: Setup &amp; Realistic Geometry
+            </span>
+            <span id="axisDimensionBadge" class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-200 border border-slate-700 font-mono font-bold">
+              A–B: 10m | C–D: 7m
+            </span>
+          </div>
+          <div class="flex items-center gap-2 text-slate-300">
+            <span class="text-[11px] text-slate-400">5-Min Ball Timer:</span>
+            <span id="drillClock" class="font-mono font-bold text-blue-300 bg-slatex-900 px-2.5 py-0.5 rounded-md border border-slate-700/80">
+              00:00 / 05:00
+            </span>
+          </div>
+        </div>
+
+        <!-- Responsive Canvas Container -->
+        <div class="relative w-full aspect-[16/11] min-h-[340px] sm:min-h-[430px] rounded-xl overflow-hidden border border-emerald-500/25 bg-[#0f3d22] shadow-inner">
+          <canvas id="pitchCanvas" class="w-full h-full block touch-none"></canvas>
+        </div>
+
+        <!-- Playback & Step Controls -->
+        <div class="mt-3 pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2.5 px-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              id="playPauseBtn"
+              type="button"
+              class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 active:scale-[0.99] text-white font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-blue-600/30 transition cursor-pointer"
+            >
+              <span id="playPauseIcon">⏸</span>
+              <span id="playPauseLabel">Pause</span>
+            </button>
+
+            <button
+              id="stepBackBtn"
+              type="button"
+              class="px-3 py-2 rounded-xl bg-slatex-850 hover:bg-slatex-800 border border-slate-700 text-slate-200 font-semibold text-xs sm:text-sm transition cursor-pointer"
+              title="Previous Tactical Phase"
+            >
+              ⏮ Step Back
+            </button>
+
+            <button
+              id="stepForwardBtn"
+              type="button"
+              class="px-3 py-2 rounded-xl bg-slatex-850 hover:bg-slatex-800 border border-slate-700 text-slate-200 font-semibold text-xs sm:text-sm transition cursor-pointer"
+              title="Next Tactical Phase"
+            >
+              Step Forward ⏭
+            </button>
+
+            <button
+              id="resetBtn"
+              type="button"
+              class="px-3 py-2 rounded-xl bg-slatex-850 hover:bg-slatex-800 border border-slate-700 text-slate-300 font-semibold text-xs sm:text-sm transition cursor-pointer"
+              title="Reset Drill"
+            >
+              ↺ Reset
+            </button>
+          </div>
+
+          <!-- Speed Controls -->
+          <div class="flex items-center gap-1 bg-slatex-900/95 p-1 rounded-xl border border-slate-800">
+            <span class="text-[11px] text-slate-400 px-2 hidden sm:inline">Speed:</span>
+            <button type="button" data-speed="0.5" class="speed-btn px-2.5 py-1 rounded-lg text-xs font-mono font-semibold text-slate-300 hover:bg-slatex-800 transition cursor-pointer">
+              0.5x
+            </button>
+            <button type="button" data-speed="1" class="speed-btn px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-blue-600 text-white transition cursor-pointer">
+              1x
+            </button>
+            <button type="button" data-speed="1.5" class="speed-btn px-2.5 py-1 rounded-lg text-xs font-mono font-semibold text-slate-300 hover:bg-slatex-800 transition cursor-pointer">
+              1.5x
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dedicated Audio / Voiceover Script Panel (Separated from Visuals) -->
+      <div class="panel-card rounded-2xl p-4 border-l-4 border-l-blue-500">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-slate-800/80">
+          <div class="flex items-center gap-2">
+            <span class="text-base">🎙️</span>
+            <div>
+              <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-blue-300">
+                Audio / Voiceover Script (Synchronized Narration)
+              </h2>
+              <p class="text-[11px] text-slate-400">
+                Separated from visual overlays so coaching cues remain calm, concise, and clear
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button
+              id="speakNowBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl bg-slatex-850 hover:bg-slatex-800 border border-slate-700 text-xs font-semibold text-slate-200 transition cursor-pointer"
+              title="Read current phase script aloud"
+            >
+              🔊 Speak Cue
+            </button>
+            <button
+              id="ttsToggleBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl bg-slatex-850 hover:bg-slatex-800 border border-slate-700 text-xs font-bold text-slate-300 flex items-center gap-1.5 transition cursor-pointer"
+              aria-pressed="false"
+            >
+              <span id="ttsStatusDot" class="w-2 h-2 rounded-full bg-slate-500"></span>
+              <span id="ttsToggleLabel">Voiceover Audio (TTS): OFF</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Synchronized Script Quote -->
+        <div class="bg-slatex-900/90 rounded-xl p-3.5 border border-slate-800">
+          <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+            <span id="voicePhaseLabel" class="font-semibold text-amber-300">Phase 1 — Geometry &amp; Equipment Reference</span>
+            <span id="ttsSupportNote" class="font-mono text-[10px] text-slate-500">Web Speech API Ready</span>
+          </div>
+          <p id="voiceoverText" class="text-sm sm:text-base font-medium text-white leading-relaxed">
+            “A and B anchor the 10-meter longitudinal axis, while C and D form the 7-meter lateral axis. Every piece of equipment has a distinct tactical role: the red pole represents the defender, the blue cone marks reception, and the red dot defines ball orientation.”
+          </p>
+        </div>
+
+        <!-- Cognitive Chain Bar -->
+        <div class="mt-3 overflow-x-auto pb-0.5">
+          <div id="cognitivePipeline" class="flex items-center justify-between gap-1.5 min-w-[500px] text-center">
+            <div data-step="0" class="cog-step flex-1 py-1.5 px-2 rounded-xl bg-slatex-900 border border-slate-800 transition-all">
+              <div class="text-xs font-bold text-blue-300">Scan 👁</div>
+            </div>
+            <span class="text-slate-600 text-xs">→</span>
+            <div data-step="1" class="cog-step flex-1 py-1.5 px-2 rounded-xl bg-slatex-900 border border-slate-800 transition-all">
+              <div class="text-xs font-bold text-emerald-300">Predict</div>
+            </div>
+            <span class="text-slate-600 text-xs">→</span>
+            <div data-step="2" class="cog-step flex-1 py-1.5 px-2 rounded-xl bg-slatex-900 border border-slate-800 transition-all">
+              <div class="text-xs font-bold text-amber-300">Timing</div>
+            </div>
+            <span class="text-slate-600 text-xs">→</span>
+            <div data-step="3" class="cog-step flex-1 py-1.5 px-2 rounded-xl bg-slatex-900 border border-slate-800 transition-all">
+              <div class="text-xs font-bold text-rose-300">Decision ⚡</div>
+            </div>
+            <span class="text-slate-600 text-xs">→</span>
+            <div data-step="4" class="cog-step flex-1 py-1.5 px-2 rounded-xl bg-slatex-900 border border-slate-800 transition-all">
+              <div class="text-xs font-bold text-indigo-300">Execution</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Equipment Legend, Progress Variables & Cognitive Layer Controls (5 cols) -->
+    <aside class="lg:col-span-5 flex flex-col gap-3.5">
+      <!-- Hand-Drawn Sketch Equipment Legend -->
+      <div class="panel-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-2.5">
+          <h2 class="text-sm font-extrabold text-white">Equipment &amp; Pitch Key (Hand-Drawn Sketch)</h2>
+          <span class="text-[11px] font-mono text-slate-400">4-Node Dynamic Diamond</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+          <!-- Red Pole -->
+          <div class="p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 flex items-start gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center shrink-0 mt-0.5">
+              <span class="text-rose-400 font-extrabold text-sm">⊥</span>
+            </div>
+            <div>
+              <div class="font-bold text-rose-300">Red Pole / Dummy (⊥)</div>
+              <p class="text-[11px] text-slate-400 leading-snug">
+                Defender/marking at A, B, C &amp; D for lateral escape and creating private receiving space.
+              </p>
+            </div>
+          </div>
+
+          <!-- Blue Small Cone -->
+          <div class="p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 flex items-start gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-blue-500/15 border border-blue-500/30 flex items-center justify-center shrink-0 mt-0.5">
+              <span class="w-3.5 h-3.5 rounded-full bg-blue-500 border border-white inline-block"></span>
+            </div>
+            <div>
+              <div class="font-bold text-blue-300">Blue Small Cone (•)</div>
+              <p class="text-[11px] text-slate-400 leading-snug">
+                Marks the reception reference point (receive beside cone, never collide with it).
+              </p>
+            </div>
+          </div>
+
+          <!-- Red Orientation Dot -->
+          <div class="p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 flex items-start gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-red-500/15 border border-red-500/30 flex items-center justify-center shrink-0 mt-0.5">
+              <span class="w-3 h-3 rounded-full bg-red-500 ring-2 ring-red-300/40 inline-block"></span>
+            </div>
+            <div>
+              <div class="font-bold text-red-300">Red Orientation Dot (•)</div>
+              <p class="text-[11px] text-slate-400 leading-snug">
+                Ball exit target behind/beside cone (e.g., receive left of cone → orient behind to right).
+              </p>
+            </div>
+          </div>
+
+          <!-- Red Dashed Space Zones -->
+          <div class="p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 flex items-start gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-amber-500/10 border border-dashed border-rose-400/70 flex items-center justify-center shrink-0 mt-0.5">
+              <span class="text-rose-300 font-bold text-xs">□</span>
+            </div>
+            <div>
+              <div class="font-bold text-amber-200">Dashed Space Pockets (□)</div>
+              <p class="text-[11px] text-slate-400 leading-snug">
+                Open space pockets created or vacated as lateral nodes C &amp; D shift with play.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress Variables Overlay Bar -->
+      <div class="panel-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <h2 class="text-sm font-extrabold text-white flex items-center gap-2">
+              <span>Progress Variables</span>
+              <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md bg-indigo-500/15 text-indigo-300 border border-indigo-400/25">
+                3 Independent Controls
+              </span>
+            </h2>
+          </div>
+          <button
+            id="addRepBtn"
+            type="button"
+            class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-400/30 text-xs font-bold transition cursor-pointer"
+          >
+            +1 Pass/Rec
+          </button>
+        </div>
+
+        <div class="space-y-3">
+          <!-- Variable 1: Players (3+3 Rotation) -->
+          <div class="p-3 rounded-xl bg-slatex-900/90 border border-slate-800">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-xs font-bold text-white">1. Players — 3+3 Rotation (<span class="font-mono text-rose-300">AB ↔ CD</span>)</span>
+              <span id="roleStatusBadge" class="text-[11px] font-mono font-bold px-2 py-0.5 rounded bg-rose-500/15 text-rose-300 border border-rose-500/30">
+                Anchor: AB | Lateral: CD
+              </span>
+            </div>
+            <div class="flex items-center justify-between gap-2.5">
+              <div id="playersBlocks" class="grid grid-cols-4 gap-1.5 flex-1">
+                <div class="h-2 rounded-sm bg-rose-500"></div>
+                <div class="h-2 rounded-sm bg-slate-800"></div>
+                <div class="h-2 rounded-sm bg-slate-800"></div>
+                <div class="h-2 rounded-sm bg-slate-800"></div>
+              </div>
+              <span id="repCounterLabel" class="text-xs font-mono font-bold text-slate-200 shrink-0">
+                3+3: 0/3
+              </span>
+              <button
+                id="swapRolesBtn"
+                type="button"
+                class="text-[11px] font-bold text-rose-300 hover:text-rose-200 underline underline-offset-2 cursor-pointer shrink-0"
+              >
+                Swap Roles
+              </button>
+            </div>
+          </div>
+
+          <!-- Variable 2: Ball (Ground / Aerial 5 min) -->
+          <div class="p-3 rounded-xl bg-slatex-900/90 border border-slate-800">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-xs font-bold text-white">2. Ball — Ground / Aerial (Every 5 min)</span>
+              <span id="ballTypeBadge" class="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                Ground Pass
+              </span>
+            </div>
+            <div class="flex items-center justify-between gap-2.5">
+              <div id="ballBlocks" class="grid grid-cols-4 gap-1.5 flex-1">
+                <div class="h-2 rounded-sm bg-emerald-500"></div>
+                <div class="h-2 rounded-sm bg-emerald-500"></div>
+                <div class="h-2 rounded-sm bg-slate-800"></div>
+                <div class="h-2 rounded-sm bg-slate-800"></div>
+              </div>
+              <button
+                id="toggleBallBtn"
+                type="button"
+                class="px-2.5 py-1 rounded-lg bg-slatex-850 hover:bg-slatex-800 border border-slate-700 text-[11px] font-bold text-emerald-300 transition cursor-pointer shrink-0"
+              >
+                Toggle Ground / Aerial
+              </button>
+            </div>
+          </div>
+
+          <!-- Variable 3: Distance (10x7m -> 20x15m -> 30x25m) -->
+          <div class="p-3 rounded-xl bg-slatex-900/90 border border-slate-800">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold text-white">3. Distance — Spatial Scaling</span>
+              <span id="distanceStageBadge" class="text-[11px] font-mono font-bold px-2 py-0.5 rounded bg-blue-500/15 text-blue-300 border border-blue-500/30">
+                10×7m
+              </span>
+            </div>
+            <div class="grid grid-cols-3 gap-1.5">
+              <button
+                type="button"
+                data-stage="1"
+                class="stage-btn py-1.5 px-2 rounded-lg text-xs font-mono font-bold bg-blue-600 text-white border border-blue-400/50 transition cursor-pointer"
+              >
+                10×7m
+              </button>
+              <button
+                type="button"
+                data-stage="2"
+                class="stage-btn py-1.5 px-2 rounded-lg text-xs font-mono font-semibold bg-slatex-850 text-slate-300 border border-slate-700 hover:border-blue-400/50 transition cursor-pointer"
+              >
+                20×15m
+              </button>
+              <button
+                type="button"
+                data-stage="3"
+                class="stage-btn py-1.5 px-2 rounded-lg text-xs font-mono font-semibold bg-slatex-850 text-slate-300 border border-slate-700 hover:border-blue-400/50 transition cursor-pointer"
+              >
+                30×25m
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toggleable Cognitive Layer Controls -->
+      <div class="panel-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="text-sm font-extrabold text-white">Cognitive Layer Overlays</h2>
+          <span class="text-[11px] text-slate-400">Toggle to avoid clutter</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+          <label class="flex items-center justify-between p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 hover:border-slate-700 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">👁 Scan Pulse</span>
+            <input id="toggleScan" type="checkbox" checked class="w-4 h-4 accent-blue-500 rounded cursor-pointer" />
+          </label>
+
+          <label class="flex items-center justify-between p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 hover:border-slate-700 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">🫁 Chest Open + Arrows</span>
+            <input id="toggleChest" type="checkbox" checked class="w-4 h-4 accent-blue-500 rounded cursor-pointer" />
+          </label>
+
+          <label class="flex items-center justify-between p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 hover:border-slate-700 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">🟢 Prediction Circle</span>
+            <input id="togglePrediction" type="checkbox" checked class="w-4 h-4 accent-blue-500 rounded cursor-pointer" />
+          </label>
+
+          <label class="flex items-center justify-between p-2.5 rounded-xl bg-slatex-900/90 border border-slate-800 hover:border-slate-700 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">⚡ Decision Flash</span>
+            <input id="toggleDecision" type="checkbox" checked class="w-4 h-4 accent-blue-500 rounded cursor-pointer" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Diamond Theory Principles Badge -->
+      <div class="panel-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-blue-300">
+            Diamond Theory Principles
+          </span>
+          <span class="text-[10px] font-mono text-slate-400">Body Before Football</span>
+        </div>
+        <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+          <span class="px-2.5 py-1 rounded-lg bg-slatex-900 border border-slate-700/80 text-slate-200">🫁 Chest Open</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slatex-900 border border-slate-700/80 text-slate-200">👁 Continuous Scan</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slatex-900 border border-slate-700/80 text-slate-200">⚡ Move Before the Ball</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slatex-900 border border-slate-700/80 text-slate-200">🎯 Orient the First Touch</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slatex-900 border border-slate-700/80 text-slate-200">🧠 Prepare the Next Action</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer Motto -->
+  <footer class="border-t border-slate-800/80 bg-slatex-900/80 py-2.5 px-4 text-center text-xs text-slate-400">
+    <span class="font-bold text-blue-300">Vision Creates Time</span>
+    <span class="mx-2 text-slate-600">|</span>
+    <span class="font-mono text-slate-300">Scan → Predict → Timing → Decision → Execution</span>
+    <span class="mx-2 text-slate-600 hidden sm:inline">•</span>
+    <span class="hidden sm:inline italic text-slate-400">“Every action prepares the next action.”</span>
+  </footer>
+
+  <script>
+    /**
+     * DT-001 | Specific Warm-up — Body Before Football (Diamond Theory)
+     * Interactive Tactical & Cognitive Canvas Simulator
+     *
+     * Key Architectural Components:
+     * 1. Hand-Drawn Sketch Geometry & Equipment:
+     *    - Longitudinal axis: Player A (top) & Player B (bottom) at 10m baseline.
+     *    - Lateral axis: Player C (left) & Player D (right) at 7m baseline, dynamically
+     *      deforming the diamond shape as lateral players shift inward/backward.
+     *    - Equipment at all 4 nodes: Red Pole/Dummy (⊥), Blue Small Cone (•),
+     *      Red Orientation Dot (•), and Red Dashed Space Pockets (□).
+     * 2. Five Tactical Scenarios (1, 2, 3A, 3B, 4) with discrete step-by-step phases
+     *    so coaches can play continuously or step forward/backward cleanly.
+     * 3. Synchronized Audio/Voiceover Script + Web Speech API TTS option, separated
+     *    from toggleable Cognitive Layer overlays (Scan, Chest Open, Prediction, Decision).
+     */
+    (function () {
+      const canvas = document.getElementById('pitchCanvas');
+      const ctx = canvas.getContext('2d');
+
+      // Spatial Scaling Stages
+      const STAGES = {
+        1: { label: '10×7m', abMeters: 10, cdMeters: 7, scale: 0.84 },
+        2: { label: '20×15m', abMeters: 20, cdMeters: 15, scale: 0.94 },
+        3: { label: '30×25m', abMeters: 30, cdMeters: 25, scale: 1.03 },
+      };
+
+      // Scenario Definitions with Step-by-Step Phases & Voiceover Scripts
+      const SCENARIOS = {
+        1: {
+          tag: 'Scenario 1: Diamond & Equipment',
+          phases: [
+            {
+              name: 'Step 1/3: Realistic 10m × 7m Diamond Axis',
+              cogStep: 0,
+              voice:
+                'A at the top and B at the bottom form the 10-meter longitudinal axis. C on the left and D on the right sit closer at 7 meters, creating a realistic football diamond that deforms dynamically with movement.',
+            },
+            {
+              name: 'Step 2/3: Red Pole (⊥) vs Blue Cone (•)',
+              cogStep: 1,
+              voice:
+                'Each node has a red pole representing a marking defender, and a blue small cone marking the reception reference point. Never ask for the ball with a defender pinned to your back.',
+            },
+            {
+              name: 'Step 3/3: Red Orientation Dot (•) & Space Pockets (□)',
+              cogStep: 3,
+              voice:
+                'The red orientation dot defines where the first touch exits behind the cone. Dashed red pockets highlight open spaces created for the next action.',
+            },
+          ],
+        },
+        2: {
+          tag: 'Scenario 2: Lateral Escape & Orient',
+          phases: [
+            {
+              name: 'Step 1/4: Scan & Trigger at Pass Release',
+              cogStep: 0,
+              voice:
+                'B prepares to pass to A. At the exact moment B releases the pass, A scans and breaks laterally off the red pole to escape marking and claim private space.',
+            },
+            {
+              name: 'Step 2/4: C Slides Laterally to Shorten Support',
+              cogStep: 1,
+              voice:
+                'As the ball travels toward A, lateral player C slides inward toward A to shorten the support distance and offer an immediate wall-pass angle.',
+            },
+            {
+              name: 'Step 3/4: Receive Beside Blue Cone (Left)',
+              cogStep: 2,
+              voice:
+                'A arrives beside the left of the blue cone with an open chest, shielding the ball away from the red pole.',
+            },
+            {
+              name: 'Step 4/4: Orient Behind Cone to Red Dot & Pass',
+              cogStep: 4,
+              voice:
+                'A orients the first touch behind the cone onto the red orientation dot on the right, opening a clean passing lane back to B.',
+            },
+          ],
+        },
+        '3A': {
+          tag: 'Scenario 3A: Oriented Toward Lateral Node',
+          phases: [
+            {
+              name: 'Step 1/3: A Orients First Touch Toward C',
+              cogStep: 2,
+              voice:
+                'A receives beside the cone and orients the first touch directly toward lateral node C on the left.',
+            },
+            {
+              name: 'Step 2/3: C Drops Backward to Leave Space',
+              cogStep: 3,
+              voice:
+                'Because A is oriented toward C, C immediately drops backward—leaving open space so C neither crowds A nor blocks A’s forward vision angle.',
+            },
+            {
+              name: 'Step 3/3: C Remains a Clean Option',
+              cogStep: 4,
+              voice:
+                'By dropping back, C preserves A’s passing lanes while remaining a clean, unpressured passing option.',
+            },
+          ],
+        },
+        '3B': {
+          tag: 'Scenario 3B: Not Oriented Toward Lateral Node',
+          phases: [
+            {
+              name: 'Step 1/3: A Orients Away from Lateral Node C',
+              cogStep: 1,
+              voice:
+                'Here, A receives and orients away from lateral node C, keeping play aligned along the longitudinal axis.',
+            },
+            {
+              name: 'Step 2/3: C Holds Space & Prepares as an Option',
+              cogStep: 2,
+              voice:
+                'When play is not oriented toward C, C does not retreat. C holds the lateral pocket with an open chest, staying available as a passing solution.',
+            },
+            {
+              name: 'Step 3/3: C Moves Only After Pass Returns to B',
+              cogStep: 4,
+              voice:
+                'C remains patient in the pocket and initiates movement only after A’s return pass reaches B.',
+            },
+          ],
+        },
+        4: {
+          tag: 'Scenario 4: Defensive Closure & Full Tempo',
+          phases: [
+            {
+              name: 'Step 1/4: Immediate Defensive Closure After Pass',
+              cogStep: 0,
+              voice:
+                'After passing to A, the passer closes down immediately to apply realistic pressure and read A’s body posture before the first touch.',
+            },
+            {
+              name: 'Step 2/4: Escape Pole & Orient Under Pressure',
+              cogStep: 2,
+              voice:
+                'Reading the closure, A escapes the red pole early, receives beside the blue cone, and orients behind it toward the red dot.',
+            },
+            {
+              name: 'Step 3/4: Dynamic Diamond Deformation (C & D)',
+              cogStep: 3,
+              voice:
+                'C and D continuously adjust laterally and backward based on A’s body orientation, deforming the diamond in real time.',
+            },
+            {
+              name: 'Step 4/4: 3+3 Rotation & Match Tempo',
+              cogStep: 4,
+              voice:
+                'After 3 successful passes and 3 receptions, pairs A–B and C–D swap roles. Every action prepares the next action.',
+            },
+          ],
+        },
+      };
+
+      // Application State
+      const state = {
+        playing: true,
+        speed: 1.0,
+        scenario: '1',
+        phaseIndex: 0,
+        phaseProgress: 0, // 0..1 within current phase
+        simTime: 0,
+        drillSeconds: 0, // 0..300s (5-min Ground/Aerial timer)
+        // Progress Variables
+        abIsAnchor: true, // true: A & B anchor pass/receive, C & D lateral; false: swapped
+        repCount: 0, // 0..3 (3 passes + 3 receptions)
+        ballType: 'ground', // 'ground' | 'aerial'
+        stage: 1, // 1: 10x7m, 2: 20x15m, 3: 30x25m
+        // Cognitive Overlays
+        showScan: true,
+        showChest: true,
+        showPrediction: true,
+        showDecision: true,
+        // Audio TTS
+        ttsEnabled: false,
+        lastSpokenKey: '',
+        // Canvas Dimensions
+        viewW: 800,
+        viewH: 550,
+        dpr: 1,
+      };
+
+      // DOM Elements
+      const playPauseBtn = document.getElementById('playPauseBtn');
+      const playPauseIcon = document.getElementById('playPauseIcon');
+      const playPauseLabel = document.getElementById('playPauseLabel');
+      const stepBackBtn = document.getElementById('stepBackBtn');
+      const stepForwardBtn = document.getElementById('stepForwardBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const scenarioTag = document.getElementById('scenarioTag');
+      const activeStepPill = document.getElementById('activeStepPill');
+      const axisDimensionBadge = document.getElementById('axisDimensionBadge');
+      const drillClock = document.getElementById('drillClock');
+      const voicePhaseLabel = document.getElementById('voicePhaseLabel');
+      const voiceoverText = document.getElementById('voiceoverText');
+      const ttsToggleBtn = document.getElementById('ttsToggleBtn');
+      const ttsStatusDot = document.getElementById('ttsStatusDot');
+      const ttsToggleLabel = document.getElementById('ttsToggleLabel');
+      const speakNowBtn = document.getElementById('speakNowBtn');
+      const roleStatusBadge = document.getElementById('roleStatusBadge');
+      const playersBlocks = document.getElementById('playersBlocks');
+      const repCounterLabel = document.getElementById('repCounterLabel');
+      const ballTypeBadge = document.getElementById('ballTypeBadge');
+      const ballBlocks = document.getElementById('ballBlocks');
+      const distanceStageBadge = document.getElementById('distanceStageBadge');
+
+      // Speech Synthesis Helper (Graceful fallback if unsupported)
+      function speakText(text, force = false) {
+        if (!('speechSynthesis' in window)) {
+          document.getElementById('ttsSupportNote').textContent = 'TTS Unavailable in Browser';
+          return;
+        }
+        if (!state.ttsEnabled && !force) return;
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = 'en-US';
+          utter.rate = 0.98;
+          utter.pitch = 1.0;
+          window.speechSynthesis.speak(utter);
+        } catch (err) {
+          // Ignore speech errors in restricted iframes
+        }
+      }
+
+      // Resize Canvas with High-DPI Clarity
+      function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        state.dpr = dpr;
+        state.viewW = rect.width;
+        state.viewH = rect.height;
+        canvas.width = Math.round(rect.width * dpr);
+        canvas.height = Math.round(rect.height * dpr);
+      }
+
+      // Compute Baseline Node Anchors (Top=A, Bottom=B, Left=C, Right=D)
+      function getBaseGeometry() {
+        const w = state.viewW;
+        const h = state.viewH;
+        const cx = w * 0.5;
+        const cy = h * 0.51;
+        const st = STAGES[state.stage];
+
+        // A & B on longitudinal (vertical) axis; C & D closer on lateral (horizontal) axis
+        const ry = Math.min(h * 0.35, 195) * st.scale;
+        const rx = Math.min(w * 0.25, 175) * st.scale;
+
+        return {
+          cx,
+          cy,
+          rx,
+          ry,
+          base: {
+            A: { x: cx, y: cy - ry }, // Top vertex (10m longitudinal)
+            B: { x: cx, y: cy + ry }, // Bottom vertex (10m longitudinal)
+            C: { x: cx - rx, y: cy }, // Left vertex (7m lateral)
+            D: { x: cx + rx, y: cy }, // Right vertex (7m lateral)
+          },
+        };
+      }
+
+      // Smooth interpolation helper
+      function lerp(a, b, t) {
+        return a + (b - a) * Math.max(0, Math.min(1, t));
+      }
+      function easeInOut(t) {
+        const c = Math.max(0, Math.min(1, t));
+        return c * c * (3 - 2 * c);
+      }
+
+      /**
+       * Compute exact tactical positions for Players A, B, C, D, Equipment, Ball,
+       * and Cognitive Overlays for the active scenario & phaseProgress.
+       */
+      function evaluateTacticalFrame() {
+        const { cx, cy, rx, ry, base } = getBaseGeometry();
+        const sc = state.scenario;
+        const ph = state.phaseIndex;
+        const t = easeInOut(state.phaseProgress);
+
+        // Equipment positions anchored at each vertex
+        // At A (Top): Red Pole slightly behind/right, Blue Cone slightly left of center, Red Orientation Dot behind/right of cone
+        const equipment = {
+          A: {
+            pole: { x: base.A.x + 22, y: base.A.y - 16 },
+            cone: { x: base.A.x - 14, y: base.A.y + 16 },
+            dot: { x: base.A.x + 14, y: base.A.y + 10 },
+          },
+          B: {
+            pole: { x: base.B.x - 22, y: base.B.y + 16 },
+            cone: { x: base.B.x + 14, y: base.B.y - 16 },
+            dot: { x: base.B.x - 14, y: base.B.y - 10 },
+          },
+          C: {
+            pole: { x: base.C.x - 24, y: base.C.y },
+            cone: { x: base.C.x + 16, y: base.C.y - 12 },
+            dot: { x: base.C.x + 16, y: base.C.y + 12 },
+          },
+          D: {
+            pole: { x: base.D.x + 24, y: base.D.y },
+            cone: { x: base.D.x - 16, y: base.D.y - 12 },
+            dot: { x: base.D.x - 16, y: base.D.y + 12 },
+          },
+        };
+
+        // Space pockets (□ dashed red squares matching sketch)
+        const pockets = [
+          { x: cx - rx * 0.56, y: cy - ry * 0.48, active: false }, // Top-left pocket
+          { x: cx + rx * 0.56, y: cy - ry * 0.48, active: false }, // Top-right pocket
+          { x: cx - rx * 0.56, y: cy + ry * 0.48, active: false }, // Bottom-left pocket
+          { x: cx + rx * 0.56, y: cy + ry * 0.48, active: false }, // Bottom-right pocket
+        ];
+
+        // Default Player States
+        const players = {
+          A: { x: base.A.x + 10, y: base.A.y - 6, bodyAngle: Math.PI * 0.5, scan: false, chestOpen: true, role: 'anchor' },
+          B: { x: base.B.x - 10, y: base.B.y + 6, bodyAngle: -Math.PI * 0.5, scan: false, chestOpen: true, role: 'anchor' },
+          C: { x: base.C.x - 8, y: base.C.y, bodyAngle: 0, scan: false, chestOpen: true, role: 'lateral' },
+          D: { x: base.D.x + 8, y: base.D.y, bodyAngle: Math.PI, scan: false, chestOpen: true, role: 'lateral' },
+        };
+
+        // Ball state
+        const ball = { x: players.B.x, y: players.B.y - 14, z: 0 };
+
+        // Visual cues to render (kept selective so pitch stays uncluttered)
+        const cues = {
+          passLine: null,
+          orientArrow: null,
+          escapeArrow: null,
+          lateralArrow: null,
+          closureArrow: null,
+          predictionCircle: null,
+          decisionFlash: null,
+          highlightEquipment: false,
+          goodOptionLine: null,
+          poorOptionLine: null,
+        };
+
+        // --- SCENARIO 1: Diamond & Equipment ---
+        if (sc === '1') {
+          ball.x = players.B.x;
+          ball.y = players.B.y - 18;
+          cues.highlightEquipment = ph >= 1;
+          if (ph === 0) {
+            players.A.scan = true;
+            players.C.scan = true;
+          } else if (ph === 1) {
+            cues.escapeArrow = {
+              from: { x: base.A.x + 14, y: base.A.y - 8 },
+              to: { x: equipment.A.cone.x - 14, y: equipment.A.cone.y },
+              label: 'Escape Pole',
+            };
+          } else if (ph === 2) {
+            cues.orientArrow = {
+              from: { x: equipment.A.cone.x - 10, y: equipment.A.cone.y },
+              to: { x: equipment.A.dot.x + 8, y: equipment.A.dot.y },
+              label: 'Orient Behind Cone',
+            };
+            pockets[0].active = true;
+            pockets[1].active = true;
+          }
+        }
+
+        // --- SCENARIO 2: Lateral Escape & Orient ---
+        if (sc === '2') {
+          const aStart = { x: base.A.x + 14, y: base.A.y - 10 };
+          const aRecPos = { x: equipment.A.cone.x - 14, y: equipment.A.cone.y - 2 };
+          const aOrientPos = { x: equipment.A.dot.x + 6, y: equipment.A.dot.y - 4 };
+          const cSupport = { x: base.C.x + rx * 0.34, y: base.C.y - ry * 0.28 };
+
+          if (ph === 0) {
+            // B releases pass; A breaks laterally off red pole
+            players.A.x = lerp(aStart.x, aRecPos.x, t * 0.65);
+            players.A.y = lerp(aStart.y, aRecPos.y, t * 0.65);
+            players.A.scan = true;
+            players.C.scan = true;
+            ball.x = lerp(players.B.x, aRecPos.x, t * 0.38);
+            ball.y = lerp(players.B.y - 14, aRecPos.y, t * 0.38);
+            cues.escapeArrow = { from: aStart, to: aRecPos, label: 'Lateral Escape' };
+            cues.passLine = { from: { x: players.B.x, y: players.B.y - 14 }, to: aRecPos, color: '#f43f5e' };
+            cues.predictionCircle = { x: aRecPos.x, y: aRecPos.y };
+          } else if (ph === 1) {
+            // C slides laterally inward toward A to shorten support distance
+            players.A.x = lerp(aStart.x, aRecPos.x, 0.65 + t * 0.35);
+            players.A.y = lerp(aStart.y, aRecPos.y, 0.65 + t * 0.35);
+            players.C.x = lerp(base.C.x - 8, cSupport.x, t);
+            players.C.y = lerp(base.C.y, cSupport.y, t);
+            players.C.bodyAngle = Math.atan2(players.A.y - players.C.y, players.A.x - players.C.x);
+            players.C.scan = true;
+            ball.x = lerp(players.B.x, aRecPos.x, 0.38 + t * 0.55);
+            ball.y = lerp(players.B.y - 14, aRecPos.y, 0.38 + t * 0.55);
+            cues.lateralArrow = { from: { x: base.C.x, y: base.C.y }, to: cSupport, label: 'Shorten Support' };
+            cues.passLine = { from: { x: players.B.x, y: players.B.y - 14 }, to: aRecPos, color: '#f43f5e' };
+          } else if (ph === 2) {
+            // Receive beside blue cone (left)
+            players.A.x = aRecPos.x;
+            players.A.y = aRecPos.y;
+            players.A.bodyAngle = Math.PI * 0.35; // Open chest angle
+            players.C.x = cSupport.x;
+            players.C.y = cSupport.y;
+            ball.x = aRecPos.x + 4;
+            ball.y = aRecPos.y + 8;
+            cues.decisionFlash = { x: aRecPos.x, y: aRecPos.y };
+            cues.orientArrow = { from: aRecPos, to: aOrientPos, label: 'Orient Behind Cone' };
+          } else if (ph === 3) {
+            // Orient behind cone to red dot on right & return pass to B
+            players.A.x = lerp(aRecPos.x, aOrientPos.x, Math.min(1, t * 1.4));
+            players.A.y = lerp(aRecPos.y, aOrientPos.y, Math.min(1, t * 1.4));
+            players.A.bodyAngle = Math.PI * 0.55;
+            players.C.x = cSupport.x;
+            players.C.y = cSupport.y;
+            if (t < 0.45) {
+              const ot = t / 0.45;
+              ball.x = lerp(aRecPos.x + 4, equipment.A.dot.x, ot);
+              ball.y = lerp(aRecPos.y + 8, equipment.A.dot.y, ot);
+            } else {
+              const pt = (t - 0.45) / 0.55;
+              ball.x = lerp(equipment.A.dot.x, players.B.x, pt);
+              ball.y = lerp(equipment.A.dot.y, players.B.y - 14, pt);
+            }
+            cues.passLine = { from: equipment.A.dot, to: { x: players.B.x, y: players.B.y - 14 }, color: '#38bdf8' };
+            pockets[1].active = true;
+          }
+        }
+
+        // --- SCENARIO 3A: Oriented Toward Lateral Node (C Drops Backward) ---
+        if (sc === '3A') {
+          const aLeftCone = { x: equipment.A.cone.x - 10, y: equipment.A.cone.y + 2 };
+          const cStart = { x: base.C.x + rx * 0.22, y: base.C.y - ry * 0.2 };
+          const cDropBack = { x: base.C.x - rx * 0.24, y: base.C.y + ry * 0.14 }; // Drops backward to leave space!
+
+          if (ph === 0) {
+            players.A.x = aLeftCone.x;
+            players.A.y = aLeftCone.y;
+            players.A.bodyAngle = Math.PI * 0.78; // Oriented toward C
+            players.C.x = cStart.x;
+            players.C.y = cStart.y;
+            players.C.scan = true;
+            ball.x = lerp(players.B.x, aLeftCone.x - 4, t);
+            ball.y = lerp(players.B.y - 14, aLeftCone.y + 8, t);
+            cues.orientArrow = { from: aLeftCone, to: { x: cDropBack.x + 28, y: cDropBack.y - 12 }, label: 'Orient Toward C' };
+            pockets[0].active = true;
+          } else if (ph === 1) {
+            players.A.x = aLeftCone.x;
+            players.A.y = aLeftCone.y;
+            players.A.bodyAngle = Math.PI * 0.78;
+            players.C.x = lerp(cStart.x, cDropBack.x, t);
+            players.C.y = lerp(cStart.y, cDropBack.y, t);
+            players.C.bodyAngle = -0.25;
+            players.C.scan = true;
+            ball.x = aLeftCone.x - 6;
+            ball.y = aLeftCone.y + 10;
+            cues.lateralArrow = { from: cStart, to: cDropBack, label: 'Drop Back (Leave Space)' };
+            cues.predictionCircle = { x: cDropBack.x, y: cDropBack.y };
+            pockets[0].active = true;
+          } else if (ph === 2) {
+            players.A.x = aLeftCone.x;
+            players.A.y = aLeftCone.y;
+            players.A.bodyAngle = Math.PI * 0.78;
+            players.C.x = cDropBack.x;
+            players.C.y = cDropBack.y;
+            players.C.bodyAngle = -0.25;
+            ball.x = lerp(aLeftCone.x - 6, cDropBack.x + 12, t);
+            ball.y = lerp(aLeftCone.y + 10, cDropBack.y, t);
+            cues.passLine = { from: aLeftCone, to: cDropBack, color: '#22c55e' };
+            cues.goodOptionLine = { from: aLeftCone, to: { x: players.B.x, y: players.B.y - 14 } };
+            cues.decisionFlash = { x: aLeftCone.x, y: aLeftCone.y };
+          }
+        }
+
+        // --- SCENARIO 3B: Not Oriented Toward Lateral Node (Hold Until Pass Returns to B) ---
+        if (sc === '3B') {
+          const aRightOrient = { x: equipment.A.dot.x + 8, y: equipment.A.dot.y };
+          const cPocketHold = { x: base.C.x + rx * 0.24, y: base.C.y - ry * 0.16 };
+          const cNextMove = { x: base.C.x + rx * 0.12, y: base.C.y + ry * 0.24 };
+
+          if (ph === 0) {
+            // A orients away from C (toward right/B)
+            players.A.x = aRightOrient.x;
+            players.A.y = aRightOrient.y;
+            players.A.bodyAngle = Math.PI * 0.42;
+            players.C.x = cPocketHold.x;
+            players.C.y = cPocketHold.y;
+            players.C.scan = true;
+            ball.x = aRightOrient.x;
+            ball.y = aRightOrient.y + 10;
+            cues.orientArrow = { from: equipment.A.cone, to: aRightOrient, label: 'Oriented Away from C' };
+          } else if (ph === 1) {
+            // C holds pocket with chest open, preparing as option
+            players.A.x = aRightOrient.x;
+            players.A.y = aRightOrient.y;
+            players.A.bodyAngle = Math.PI * 0.48;
+            players.C.x = cPocketHold.x;
+            players.C.y = cPocketHold.y;
+            players.C.scan = true;
+            ball.x = lerp(aRightOrient.x, players.B.x, t * 0.85);
+            ball.y = lerp(aRightOrient.y + 10, players.B.y - 14, t * 0.85);
+            cues.passLine = { from: aRightOrient, to: { x: players.B.x, y: players.B.y - 14 }, color: '#38bdf8' };
+            cues.goodOptionLine = { from: aRightOrient, to: cPocketHold };
+            pockets[0].active = true;
+          } else if (ph === 2) {
+            // Pass arrives at B -> NOW C moves for next action
+            players.A.x = lerp(aRightOrient.x, base.A.x + 10, t * 0.6);
+            players.A.y = lerp(aRightOrient.y, base.A.y - 6, t * 0.6);
+            players.C.x = lerp(cPocketHold.x, cNextMove.x, t);
+            players.C.y = lerp(cPocketHold.y, cNextMove.y, t);
+            players.C.bodyAngle = Math.atan2(players.B.y - players.C.y, players.B.x - players.C.x);
+            ball.x = players.B.x;
+            ball.y = players.B.y - 14;
+            cues.lateralArrow = { from: cPocketHold, to: cNextMove, label: 'Move After Pass to B' };
+            cues.decisionFlash = { x: cPocketHold.x, y: cPocketHold.y };
+          }
+        }
+
+        // --- SCENARIO 4: Defensive Closure & Full Match Tempo ---
+        if (sc === '4') {
+          const anchorPasser = state.abIsAnchor ? 'B' : 'D';
+          const anchorReceiver = state.abIsAnchor ? 'A' : 'C';
+          const lateralMover = state.abIsAnchor ? 'C' : 'A';
+          const lateralOpposite = state.abIsAnchor ? 'D' : 'B';
+
+          const pFrom = base[anchorPasser];
+          const pTo = base[anchorReceiver];
+          const eqTo = equipment[anchorReceiver];
+          const pLat = base[lateralMover];
+
+          // Defensive closure target (passer closes 38% toward receiver to read posture)
+          const closureTarget = {
+            x: lerp(pFrom.x, pTo.x, 0.36),
+            y: lerp(pFrom.y, pTo.y, 0.36),
+          };
+
+          if (ph === 0) {
+            // Pass release + immediate defensive closure
+            players[anchorPasser].x = lerp(pFrom.x, closureTarget.x, t);
+            players[anchorPasser].y = lerp(pFrom.y, closureTarget.y, t);
+            players[anchorPasser].scan = true;
+            players[anchorReceiver].x = lerp(pTo.x, eqTo.cone.x, t * 0.7);
+            players[anchorReceiver].y = lerp(pTo.y, eqTo.cone.y, t * 0.7);
+            players[anchorReceiver].scan = true;
+            ball.x = lerp(pFrom.x, eqTo.cone.x, t * 0.75);
+            ball.y = lerp(pFrom.y, eqTo.cone.y, t * 0.75);
+            cues.closureArrow = { from: pFrom, to: closureTarget, label: 'Close Down & Read Body' };
+            cues.passLine = { from: pFrom, to: eqTo.cone, color: '#f43f5e' };
+          } else if (ph === 1) {
+            // Receive beside cone & orient behind cone to red dot
+            players[anchorPasser].x = closureTarget.x;
+            players[anchorPasser].y = closureTarget.y;
+            players[anchorReceiver].x = lerp(eqTo.cone.x, eqTo.dot.x, t);
+            players[anchorReceiver].y = lerp(eqTo.cone.y, eqTo.dot.y, t);
+            players[anchorReceiver].scan = true;
+            ball.x = lerp(eqTo.cone.x, eqTo.dot.x, t);
+            ball.y = lerp(eqTo.cone.y, eqTo.dot.y, t);
+            cues.orientArrow = { from: eqTo.cone, to: eqTo.dot, label: 'Orient Behind Cone' };
+            cues.decisionFlash = { x: eqTo.cone.x, y: eqTo.cone.y };
+          } else if (ph === 2) {
+            // Lateral node adapts (drops back if oriented toward it, deforming diamond)
+            const latTarget = {
+              x: lerp(pLat.x, cx, -0.18),
+              y: lerp(pLat.y, pTo.y, 0.25),
+            };
+            players[anchorPasser].x = closureTarget.x;
+            players[anchorPasser].y = closureTarget.y;
+            players[anchorReceiver].x = eqTo.dot.x;
+            players[anchorReceiver].y = eqTo.dot.y;
+            players[lateralMover].x = lerp(pLat.x, latTarget.x, t);
+            players[lateralMover].y = lerp(pLat.y, latTarget.y, t);
+            players[lateralMover].scan = true;
+            ball.x = eqTo.dot.x;
+            ball.y = eqTo.dot.y;
+            cues.lateralArrow = { from: pLat, to: latTarget, label: 'Dynamic Diamond Shift' };
+            cues.predictionCircle = latTarget;
+          } else if (ph === 3) {
+            // Return pass & reset formation at match tempo
+            players[anchorPasser].x = lerp(closureTarget.x, pFrom.x, t);
+            players[anchorPasser].y = lerp(closureTarget.y, pFrom.y, t);
+            players[anchorReceiver].x = lerp(eqTo.dot.x, pTo.x, t);
+            players[anchorReceiver].y = lerp(eqTo.dot.y, pTo.y, t);
+            ball.x = lerp(eqTo.dot.x, pFrom.x, t);
+            ball.y = lerp(eqTo.dot.y, pFrom.y, t);
+            cues.passLine = { from: eqTo.dot, to: pFrom, color: '#22c55e' };
+            players[lateralOpposite].scan = true;
+          }
+        }
+
+        // Aerial pass arc elevation if ballType === 'aerial' and passLine is active
+        if (state.ballType === 'aerial' && cues.passLine) {
+          ball.z = Math.sin(state.phaseProgress * Math.PI) * 32;
+        }
+
+        return { cx, cy, rx, ry, base, equipment, pockets, players, ball, cues };
+      }
+
+      // Advance phase & handle automatic cycling
+      function stepPhase(delta) {
+        const scObj = SCENARIOS[state.scenario];
+        const total = scObj.phases.length;
+        state.phaseIndex = (state.phaseIndex + delta + total) % total;
+        state.phaseProgress = 0;
+
+        // If completing a full cycle in Scenario 4, increment 3+3 rep counter
+        if (delta > 0 && state.phaseIndex === 0 && state.scenario === '4') {
+          incrementRep();
+        }
+        syncUI(true);
+      }
+
+      function incrementRep() {
+        state.repCount += 1;
+        if (state.repCount >= 3) {
+          state.repCount = 0;
+          state.abIsAnchor = !state.abIsAnchor;
+        }
+        syncProgressVariablesUI();
+      }
+
+      function updateSimulation(dt) {
+        if (!state.playing) return;
+        const effDt = dt * state.speed;
+        state.simTime += effDt;
+
+        // 5-Minute (300s) Ball Progression Timer
+        state.drillSeconds += effDt;
+        if (state.drillSeconds >= 300) {
+          state.drillSeconds = 0;
+          state.ballType = state.ballType === 'ground' ? 'aerial' : 'ground';
+          syncProgressVariablesUI();
+        }
+
+        // Phase duration (~2.6s at 1x speed)
+        const phaseDuration = 2.6;
+        state.phaseProgress += effDt / phaseDuration;
+        if (state.phaseProgress >= 1) {
+          stepPhase(1);
+        }
+
+        // Update clock display
+        const sec = Math.floor(state.drillSeconds);
+        const mm = String(Math.floor(sec / 60)).padStart(2, '0');
+        const ss = String(sec % 60).padStart(2, '0');
+        drillClock.textContent = `${mm}:${ss} / 05:00`;
+      }
+
+      // Render Vector Pitch, Dynamic Diamond, Equipment, Players, and Overlays
+      function render() {
+        const { viewW: w, viewH: h, dpr } = state;
+        ctx.save();
+        ctx.scale(dpr, dpr);
+
+        const frame = evaluateTacticalFrame();
+        const { cx, cy, rx, ry, base, equipment, pockets, players, ball, cues } = frame;
+
+        // 1. Pitch Turf Stripes
+        const stripes = 8;
+        const stripeW = w / stripes;
+        for (let i = 0; i < stripes; i++) {
+          ctx.fillStyle = i % 2 === 0 ? '#114426' : '#14502d';
+          ctx.fillRect(i * stripeW, 0, stripeW + 1, h);
+        }
+
+        // Subtle tactical grid & pitch lines
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(14, 14, w - 28, h - 28);
+        ctx.beginPath();
+        ctx.moveTo(14, cy);
+        ctx.lineTo(w - 14, cy);
+        ctx.stroke();
+
+        // 2. Dashed Red Space Pockets (□ matching hand-drawn sketch)
+        pockets.forEach((pk) => {
+          ctx.save();
+          ctx.strokeStyle = pk.active ? 'rgba(248, 113, 113, 0.95)' : 'rgba(248, 113, 113, 0.42)';
+          ctx.fillStyle = pk.active ? 'rgba(244, 63, 94, 0.14)' : 'rgba(244, 63, 94, 0.04)';
+          ctx.lineWidth = pk.active ? 2 : 1.4;
+          ctx.setLineDash([5, 4]);
+          ctx.beginPath();
+          ctx.roundRect(pk.x - 16, pk.y - 16, 32, 32, 5);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+        });
+
+        // 3. Dynamic Diamond Perimeter Connecting Live Player Positions
+        ctx.save();
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.55)';
+        ctx.lineWidth = 2.2;
+        ctx.beginPath();
+        ctx.moveTo(players.A.x, players.A.y);
+        ctx.lineTo(players.D.x, players.D.y);
+        ctx.lineTo(players.B.x, players.B.y);
+        ctx.lineTo(players.C.x, players.C.y);
+        ctx.closePath();
+        ctx.stroke();
+
+        // Axis Reference Lines (Longitudinal A-B & Lateral C-D)
+        ctx.strokeStyle = 'rgba(147, 197, 253, 0.25)';
+        ctx.setLineDash([6, 6]);
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.moveTo(base.A.x, base.A.y);
+        ctx.lineTo(base.B.x, base.B.y);
+        ctx.moveTo(base.C.x, base.C.y);
+        ctx.lineTo(base.D.x, base.D.y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Axis Meter Pills
+        const st = STAGES[state.stage];
+        drawPill(ctx, cx + 36, cy - ry * 0.45, `${st.abMeters}m`, '#1d4ed8');
+        drawPill(ctx, cx - rx * 0.48, cy + 16, `${st.cdMeters}m`, '#0f766e');
+        ctx.restore();
+
+        // 4. Equipment at All 4 Nodes (Red Pole ⊥, Blue Small Cone •, Red Orientation Dot •)
+        ['A', 'B', 'C', 'D'].forEach((id) => {
+          const eq = equipment[id];
+          const glow = cues.highlightEquipment;
+
+          // Red Pole / Dummy (⊥)
+          ctx.save();
+          if (glow) {
+            ctx.shadowColor = '#f43f5e';
+            ctx.shadowBlur = 10;
+          }
+          ctx.strokeStyle = '#fb7185';
+          ctx.lineWidth = 3;
+          ctx.lineCap = 'round';
+          // Base bar of ⊥
+          ctx.beginPath();
+          ctx.moveTo(eq.pole.x - 8, eq.pole.y + 6);
+          ctx.lineTo(eq.pole.x + 8, eq.pole.y + 6);
+          // Vertical stem of ⊥
+          ctx.moveTo(eq.pole.x, eq.pole.y + 6);
+          ctx.lineTo(eq.pole.x, eq.pole.y - 9);
+          ctx.stroke();
+          ctx.restore();
+
+          // Blue Small Cone (• reception reference)
+          ctx.save();
+          if (glow) {
+            ctx.shadowColor = '#3b82f6';
+            ctx.shadowBlur = 10;
+          }
+          ctx.fillStyle = '#2563eb';
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.arc(eq.cone.x, eq.cone.y, 6.5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+
+          // Red Orientation Dot (• ball exit target behind/beside cone)
+          ctx.save();
+          if (glow) {
+            ctx.shadowColor = '#ef4444';
+            ctx.shadowBlur = 10;
+          }
+          ctx.fillStyle = '#ef4444';
+          ctx.strokeStyle = '#fecaca';
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.arc(eq.dot.x, eq.dot.y, 5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+        });
+
+        // 5. Selective Tactical Arrows & Cognitive Geometry
+        if (cues.goodOptionLine && state.showPrediction) {
+          drawVectorArrow(ctx, cues.goodOptionLine.from, cues.goodOptionLine.to, 'rgba(34, 197, 94, 0.75)', 2, true, '');
+        }
+        if (cues.passLine) {
+          drawVectorArrow(ctx, cues.passLine.from, cues.passLine.to, cues.passLine.color, 3, false, '');
+        }
+        if (cues.escapeArrow) {
+          drawVectorArrow(ctx, cues.escapeArrow.from, cues.escapeArrow.to, '#fbbf24', 2.4, true, cues.escapeArrow.label);
+        }
+        if (cues.orientArrow) {
+          drawVectorArrow(ctx, cues.orientArrow.from, cues.orientArrow.to, '#f87171', 2.6, false, cues.orientArrow.label);
+        }
+        if (cues.lateralArrow) {
+          drawVectorArrow(ctx, cues.lateralArrow.from, cues.lateralArrow.to, '#38bdf8', 2.5, true, cues.lateralArrow.label);
+        }
+        if (cues.closureArrow) {
+          drawVectorArrow(ctx, cues.closureArrow.from, cues.closureArrow.to, '#fb7185', 2.5, true, cues.closureArrow.label);
+        }
+
+        // Prediction Target Circle (🟢)
+        if (state.showPrediction && cues.predictionCircle) {
+          ctx.save();
+          ctx.fillStyle = 'rgba(34, 197, 94, 0.18)';
+          ctx.strokeStyle = '#4ade80';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(cues.predictionCircle.x, cues.predictionCircle.y, 17, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        // 6. Players (A, B, C, D) & Cognitive Layer Badges
+        ['A', 'B', 'C', 'D'].forEach((id) => {
+          const p = players[id];
+          const isGroupAB = id === 'A' || id === 'B';
+          const isAnchorNow = (isGroupAB && state.abIsAnchor) || (!isGroupAB && !state.abIsAnchor);
+
+          // Chest Open Aura + Directional Arrows (🫁)
+          if (state.showChest && p.chestOpen) {
+            ctx.save();
+            const grad = ctx.createRadialGradient(p.x, p.y, 8, p.x, p.y, 33);
+            grad.addColorStop(0, 'rgba(59, 130, 246, 0.34)');
+            grad.addColorStop(1, 'rgba(59, 130, 246, 0)');
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, 33, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 3 directional ticks showing open body options
+            ctx.strokeStyle = 'rgba(147, 197, 253, 0.8)';
+            ctx.lineWidth = 1.6;
+            [-0.5, 0, 0.5].forEach((offset) => {
+              const ang = p.bodyAngle + offset;
+              ctx.beginPath();
+              ctx.moveTo(p.x + Math.cos(ang) * 21, p.y + Math.sin(ang) * 21);
+              ctx.lineTo(p.x + Math.cos(ang) * 28, p.y + Math.sin(ang) * 28);
+              ctx.stroke();
+            });
+            ctx.restore();
+          }
+
+          // Player Circle
+          ctx.save();
+          ctx.fillStyle = isAnchorNow ? '#1e3a8a' : '#0f172a';
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, 17, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '700 13px Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(id, p.x, p.y + 0.5);
+          ctx.restore();
+
+          // Scan Pulse Badge (👁)
+          if (state.showScan && p.scan) {
+            const pulse = 1 + Math.sin(state.simTime * 10) * 0.12;
+            ctx.save();
+            ctx.translate(p.x, p.y - 30);
+            ctx.scale(pulse, pulse);
+            ctx.fillStyle = 'rgba(15, 23, 42, 0.92)';
+            ctx.strokeStyle = '#38bdf8';
+            ctx.lineWidth = 1.4;
+            ctx.beginPath();
+            ctx.roundRect(-13, -9, 26, 18, 7);
+            ctx.fill();
+            ctx.stroke();
+            ctx.font = '11px sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('👁', 0, 1);
+            ctx.restore();
+          }
+        });
+
+        // Decision Flash (⚡)
+        if (state.showDecision && cues.decisionFlash) {
+          ctx.save();
+          ctx.font = 'bold 18px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('⚡', cues.decisionFlash.x + 22, cues.decisionFlash.y - 20);
+          ctx.restore();
+        }
+
+        // 7. Football (with Aerial Arc Elevation)
+        ctx.save();
+        if (ball.z > 1) {
+          ctx.fillStyle = 'rgba(0, 0, 0, 0.35)';
+          ctx.beginPath();
+          ctx.ellipse(ball.x, ball.y + 5, 8, 4, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        const by = ball.y - ball.z;
+        const br = 7.5 + ball.z * 0.05;
+        ctx.fillStyle = '#ffffff';
+        ctx.strokeStyle = state.ballType === 'aerial' ? '#0284c7' : '#e11d48';
+        ctx.lineWidth = 2.4;
+        ctx.beginPath();
+        ctx.arc(ball.x, by, br, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = '#0f172a';
+        ctx.beginPath();
+        ctx.arc(ball.x, by, 2.2, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        ctx.restore();
+      }
+
+      function drawPill(ctx, x, y, text, bg) {
+        ctx.save();
+        ctx.font = '700 11px JetBrains Mono, monospace';
+        const w = ctx.measureText(text).width + 14;
+        ctx.fillStyle = bg;
+        ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.roundRect(x - w / 2, y - 10, w, 20, 6);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#ffffff';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(text, x, y + 0.5);
+        ctx.restore();
+      }
+
+      function drawVectorArrow(ctx, from, to, color, width, dashed, label) {
+        const dx = to.x - from.x;
+        const dy = to.y - from.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < 4) return;
+        const ang = Math.atan2(dy, dx);
+
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        if (dashed) ctx.setLineDash([5, 4]);
+        ctx.beginPath();
+        ctx.moveTo(from.x, from.y);
+        ctx.lineTo(to.x, to.y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Arrowhead
+        ctx.translate(to.x, to.y);
+        ctx.rotate(ang);
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(4, 0);
+        ctx.lineTo(-7, -4.5);
+        ctx.lineTo(-7, 4.5);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+
+        // Compact floating tag if provided
+        if (label) {
+          const mx = (from.x + to.x) * 0.5;
+          const my = (from.y + to.y) * 0.5 - 12;
+          ctx.save();
+          ctx.font = '600 10px Inter, sans-serif';
+          const tw = ctx.measureText(label).width + 10;
+          ctx.fillStyle = 'rgba(7, 11, 20, 0.85)';
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.roundRect(mx - tw / 2, my - 8, tw, 16, 5);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#f8fafc';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(label, mx, my + 0.5);
+          ctx.restore();
+        }
+      }
+
+      // Sync UI Elements
+      function syncUI(triggerSpeech = false) {
+        const scObj = SCENARIOS[state.scenario];
+        const phase = scObj.phases[state.phaseIndex];
+
+        scenarioTag.textContent = scObj.tag;
+        activeStepPill.textContent = phase.name;
+        voicePhaseLabel.textContent = phase.name;
+        voiceoverText.textContent = `“${phase.voice}”`;
+
+        // Highlight active cognitive step
+        document.querySelectorAll('.cog-step').forEach((el, idx) => {
+          if (idx === phase.cogStep) {
+            el.classList.add('border-blue-400', 'bg-blue-500/15', 'scale-[1.03]');
+            el.classList.remove('border-slate-800', 'bg-slatex-900');
+          } else {
+            el.classList.remove('border-blue-400', 'bg-blue-500/15', 'scale-[1.03]');
+            el.classList.add('border-slate-800', 'bg-slatex-900');
+          }
+        });
+
+        const key = `${state.scenario}-${state.phaseIndex}`;
+        if (triggerSpeech && key !== state.lastSpokenKey) {
+          state.lastSpokenKey = key;
+          speakText(phase.voice, false);
+        }
+      }
+
+      function syncProgressVariablesUI() {
+        // 1. Players 3+3 Rotation
+        roleStatusBadge.textContent = state.abIsAnchor
+          ? 'Anchor: AB | Lateral: CD'
+          : 'Anchor: CD | Lateral: AB';
+        repCounterLabel.textContent = `3+3: ${state.repCount}/3`;
+
+        const filledPlayers = state.repCount === 0 ? (state.abIsAnchor ? 1 : 3) : state.repCount + 1;
+        Array.from(playersBlocks.children).forEach((el, i) => {
+          el.className = `h-2 rounded-sm ${i < filledPlayers ? 'bg-rose-500' : 'bg-slate-800'}`;
+        });
+
+        // 2. Ball Progression
+        if (state.ballType === 'ground') {
+          ballTypeBadge.textContent = 'Ground Pass';
+          ballTypeBadge.className =
+            'text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
+        } else {
+          ballTypeBadge.textContent = 'Aerial Pass';
+          ballTypeBadge.className =
+            'text-[11px] font-bold px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30';
+        }
+        const filledBall = state.ballType === 'ground' ? 2 : 4;
+        Array.from(ballBlocks.children).forEach((el, i) => {
+          el.className = `h-2 rounded-sm ${i < filledBall ? 'bg-emerald-500' : 'bg-slate-800'}`;
+        });
+
+        // 3. Spatial Stage
+        const st = STAGES[state.stage];
+        distanceStageBadge.textContent = st.label;
+        axisDimensionBadge.textContent = `A–B: ${st.abMeters}m | C–D: ${st.cdMeters}m`;
+
+        document.querySelectorAll('.stage-btn').forEach((btn) => {
+          const s = Number(btn.dataset.stage);
+          btn.className =
+            s === state.stage
+              ? 'stage-btn py-1.5 px-2 rounded-lg text-xs font-mono font-bold bg-blue-600 text-white border border-blue-400/50 transition cursor-pointer'
+              : 'stage-btn py-1.5 px-2 rounded-lg text-xs font-mono font-semibold bg-slatex-850 text-slate-300 border border-slate-700 hover:border-blue-400/50 transition cursor-pointer';
+        });
+      }
+
+      // Event Bindings
+      playPauseBtn.addEventListener('click', () => {
+        state.playing = !state.playing;
+        playPauseIcon.textContent = state.playing ? '⏸' : '▶';
+        playPauseLabel.textContent = state.playing ? 'Pause' : 'Play';
+      });
+
+      stepBackBtn.addEventListener('click', () => {
+        state.playing = false;
+        playPauseIcon.textContent = '▶';
+        playPauseLabel.textContent = 'Play';
+        stepPhase(-1);
+        state.phaseProgress = 0.85;
+      });
+
+      stepForwardBtn.addEventListener('click', () => {
+        state.playing = false;
+        playPauseIcon.textContent = '▶';
+        playPauseLabel.textContent = 'Play';
+        stepPhase(1);
+        state.phaseProgress = 0.85;
+      });
+
+      resetBtn.addEventListener('click', () => {
+        state.phaseIndex = 0;
+        state.phaseProgress = 0;
+        state.drillSeconds = 0;
+        state.repCount = 0;
+        state.abIsAnchor = true;
+        state.ballType = 'ground';
+        state.stage = 1;
+        syncProgressVariablesUI();
+        syncUI(true);
+      });
+
+      document.querySelectorAll('.scenario-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.scenario = btn.dataset.scenario;
+          state.phaseIndex = 0;
+          state.phaseProgress = 0;
+          document.querySelectorAll('.scenario-btn').forEach((b) => {
+            b.classList.toggle('active', b === btn);
+          });
+          syncUI(true);
+        });
+      });
+
+      document.querySelectorAll('.speed-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.speed = Number(btn.dataset.speed);
+          document.querySelectorAll('.speed-btn').forEach((b) => {
+            b.className =
+              b === btn
+                ? 'speed-btn px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-blue-600 text-white transition cursor-pointer'
+                : 'speed-btn px-2.5 py-1 rounded-lg text-xs font-mono font-semibold text-slate-300 hover:bg-slatex-800 transition cursor-pointer';
+          });
+        });
+      });
+
+      ttsToggleBtn.addEventListener('click', () => {
+        state.ttsEnabled = !state.ttsEnabled;
+        ttsToggleBtn.setAttribute('aria-pressed', String(state.ttsEnabled));
+        if (state.ttsEnabled) {
+          ttsStatusDot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+          ttsToggleLabel.textContent = 'Voiceover Audio (TTS): ON';
+          ttsToggleBtn.classList.add('border-emerald-500/40', 'text-emerald-300');
+          const phase = SCENARIOS[state.scenario].phases[state.phaseIndex];
+          speakText(phase.voice, true);
+        } else {
+          ttsStatusDot.className = 'w-2 h-2 rounded-full bg-slate-500';
+          ttsToggleLabel.textContent = 'Voiceover Audio (TTS): OFF';
+          ttsToggleBtn.classList.remove('border-emerald-500/40', 'text-emerald-300');
+          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        }
+      });
+
+      speakNowBtn.addEventListener('click', () => {
+        const phase = SCENARIOS[state.scenario].phases[state.phaseIndex];
+        speakText(phase.voice, true);
+      });
+
+      document.getElementById('addRepBtn').addEventListener('click', incrementRep);
+      document.getElementById('swapRolesBtn').addEventListener('click', () => {
+        state.abIsAnchor = !state.abIsAnchor;
+        state.repCount = 0;
+        syncProgressVariablesUI();
+      });
+
+      document.getElementById('toggleBallBtn').addEventListener('click', () => {
+        state.ballType = state.ballType === 'ground' ? 'aerial' : 'ground';
+        syncProgressVariablesUI();
+      });
+
+      document.querySelectorAll('.stage-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.stage = Number(btn.dataset.stage);
+          syncProgressVariablesUI();
+        });
+      });
+
+      document.getElementById('toggleScan').addEventListener('change', (e) => (state.showScan = e.target.checked));
+      document.getElementById('toggleChest').addEventListener('change', (e) => (state.showChest = e.target.checked));
+      document.getElementById('togglePrediction').addEventListener('change', (e) => (state.showPrediction = e.target.checked));
+      document.getElementById('toggleDecision').addEventListener('change', (e) => (state.showDecision = e.target.checked));
+
+      window.addEventListener('resize', resizeCanvas);
+
+      // 60fps Animation Loop
+      let lastTime = performance.now();
+      function loop(now) {
+        const dt = Math.min(0.05, (now - lastTime) / 1000);
+        lastTime = now;
+        updateSimulation(dt);
+        render();
+        requestAnimationFrame(loop);
+      }
+
+      window.addEventListener('load', () => {
+        resizeCanvas();
+        syncProgressVariablesUI();
+        syncUI(false);
+        requestAnimationFrame(loop);
+      });
+    })();
+  </script>
+</body>
+</html>
